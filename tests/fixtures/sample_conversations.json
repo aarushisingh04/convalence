@@ -1,0 +1,452 @@
+[
+  {
+    "session_id": "sess_001",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "I was charged twice after upgrading to the annual plan.", "ts": "2026-05-01T09:00:00Z"},
+      {"role": "assistant", "content": "I can help check the billing event.", "ts": "2026-05-01T09:00:05Z"},
+      {"role": "user", "content": "Please reverse the extra charge today.", "ts": "2026-05-01T09:00:18Z"}
+    ]
+  },
+  {
+    "session_id": "sess_002",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "My invoice shows two subscription renewals for the same workspace.", "ts": "2026-05-01T10:10:00Z"},
+      {"role": "assistant", "content": "I will look into the duplicate renewal.", "ts": "2026-05-01T10:10:07Z"},
+      {"role": "user", "content": "I need one of them refunded.", "ts": "2026-05-01T10:10:20Z"}
+    ]
+  },
+  {
+    "session_id": "sess_003",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "The billing page charged my card twice when I changed plans.", "ts": "2026-05-01T11:05:00Z"},
+      {"role": "assistant", "content": "Let me gather the transaction details.", "ts": "2026-05-01T11:05:10Z"},
+      {"role": "user", "content": "I only wanted one upgrade, not two payments.", "ts": "2026-05-01T11:05:24Z"}
+    ]
+  },
+  {
+    "session_id": "sess_004",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "I canceled last week and still got billed again.", "ts": "2026-05-01T11:40:00Z"},
+      {"role": "assistant", "content": "I can review the cancellation timeline.", "ts": "2026-05-01T11:40:08Z"},
+      {"role": "user", "content": "Please refund that renewal charge.", "ts": "2026-05-01T11:40:19Z"}
+    ]
+  },
+  {
+    "session_id": "sess_005",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "Why was I charged again after downgrading my plan?", "ts": "2026-05-01T12:15:00Z"},
+      {"role": "assistant", "content": "I can inspect the billing activity.", "ts": "2026-05-01T12:15:06Z"},
+      {"role": "user", "content": "The extra charge needs a refund.", "ts": "2026-05-01T12:15:22Z"}
+    ]
+  },
+  {
+    "session_id": "sess_006",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "My credit card has a duplicate charge from your app.", "ts": "2026-05-01T13:00:00Z"},
+      {"role": "assistant", "content": "I can help verify the transaction IDs.", "ts": "2026-05-01T13:00:09Z"},
+      {"role": "user", "content": "I need the duplicate charge removed.", "ts": "2026-05-01T13:00:21Z"}
+    ]
+  },
+  {
+    "session_id": "sess_007",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "The app took payment twice during checkout.", "ts": "2026-05-01T13:45:00Z"},
+      {"role": "assistant", "content": "I will check whether the purchase retried.", "ts": "2026-05-01T13:45:07Z"},
+      {"role": "user", "content": "Can someone refund the extra payment?", "ts": "2026-05-01T13:45:25Z"}
+    ]
+  },
+  {
+    "session_id": "sess_008",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "My team got charged twice when we added more seats.", "ts": "2026-05-01T14:30:00Z"},
+      {"role": "assistant", "content": "I can investigate the seat upgrade billing.", "ts": "2026-05-01T14:30:11Z"},
+      {"role": "user", "content": "We want the extra seat charge refunded.", "ts": "2026-05-01T14:30:24Z"}
+    ]
+  },
+  {
+    "session_id": "sess_009",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "I still have not received the refund you promised last Friday.", "ts": "2026-05-02T09:00:00Z"},
+      {"role": "assistant", "content": "I can check the refund status for you.", "ts": "2026-05-02T09:00:06Z"},
+      {"role": "user", "content": "It has been pending for six days now.", "ts": "2026-05-02T09:00:18Z"}
+    ]
+  },
+  {
+    "session_id": "sess_010",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "My refund says processed but the money never arrived.", "ts": "2026-05-02T09:25:00Z"},
+      {"role": "assistant", "content": "Let me confirm the payment processor update.", "ts": "2026-05-02T09:25:10Z"},
+      {"role": "user", "content": "I need to know when the funds will land.", "ts": "2026-05-02T09:25:21Z"}
+    ]
+  },
+  {
+    "session_id": "sess_011",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "Support approved my refund but my bank account is still empty.", "ts": "2026-05-02T10:00:00Z"},
+      {"role": "assistant", "content": "I can review the payout reference.", "ts": "2026-05-02T10:00:08Z"},
+      {"role": "user", "content": "This delay is getting frustrating.", "ts": "2026-05-02T10:00:20Z"}
+    ]
+  },
+  {
+    "session_id": "sess_012",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "Can you explain why my refund is stuck in pending status?", "ts": "2026-05-02T10:40:00Z"},
+      {"role": "assistant", "content": "I will inspect the refund workflow.", "ts": "2026-05-02T10:40:12Z"},
+      {"role": "user", "content": "I was told it would be instant.", "ts": "2026-05-02T10:40:27Z"}
+    ]
+  },
+  {
+    "session_id": "sess_013",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "My card refund has been pending since Monday morning.", "ts": "2026-05-02T11:10:00Z"},
+      {"role": "assistant", "content": "I can verify the refund settlement.", "ts": "2026-05-02T11:10:09Z"},
+      {"role": "user", "content": "Nobody can tell me the expected date.", "ts": "2026-05-02T11:10:21Z"}
+    ]
+  },
+  {
+    "session_id": "sess_014",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "The refund email arrived, but the money is not back on my card.", "ts": "2026-05-02T11:55:00Z"},
+      {"role": "assistant", "content": "I can check whether the processor marked it complete.", "ts": "2026-05-02T11:55:11Z"},
+      {"role": "user", "content": "I need a real ETA.", "ts": "2026-05-02T11:55:26Z"}
+    ]
+  },
+  {
+    "session_id": "sess_015",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "My refund has been delayed longer than the five business days you promised.", "ts": "2026-05-02T12:30:00Z"},
+      {"role": "assistant", "content": "I will review the refund timing.", "ts": "2026-05-02T12:30:07Z"},
+      {"role": "user", "content": "Please escalate this delay.", "ts": "2026-05-02T12:30:18Z"}
+    ]
+  },
+  {
+    "session_id": "sess_016",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "I requested a refund two weeks ago and still see nothing.", "ts": "2026-05-02T13:10:00Z"},
+      {"role": "assistant", "content": "I can investigate the refund queue.", "ts": "2026-05-02T13:10:09Z"},
+      {"role": "user", "content": "This is taking way too long.", "ts": "2026-05-02T13:10:24Z"}
+    ]
+  },
+  {
+    "session_id": "sess_017",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "Please add SSO support for Okta in the next release.", "ts": "2026-05-03T09:00:00Z"},
+      {"role": "assistant", "content": "I can pass product feedback along.", "ts": "2026-05-03T09:00:07Z"},
+      {"role": "user", "content": "Our IT team will not adopt the product without SSO.", "ts": "2026-05-03T09:00:20Z"}
+    ]
+  },
+  {
+    "session_id": "sess_018",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "We need SCIM provisioning and Okta support.", "ts": "2026-05-03T09:30:00Z"},
+      {"role": "assistant", "content": "I can log that feature request for the team.", "ts": "2026-05-03T09:30:10Z"},
+      {"role": "user", "content": "Manual user management is slowing our rollout.", "ts": "2026-05-03T09:30:22Z"}
+    ]
+  },
+  {
+    "session_id": "sess_019",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "Please add dark mode for the dashboard.", "ts": "2026-05-03T10:05:00Z"},
+      {"role": "assistant", "content": "I can record the request for product review.", "ts": "2026-05-03T10:05:06Z"},
+      {"role": "user", "content": "Our team uses the dashboard late at night.", "ts": "2026-05-03T10:05:19Z"}
+    ]
+  },
+  {
+    "session_id": "sess_020",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "An export to CSV would save us hours every week.", "ts": "2026-05-03T10:40:00Z"},
+      {"role": "assistant", "content": "I can submit that request to product.", "ts": "2026-05-03T10:40:10Z"},
+      {"role": "user", "content": "Right now we copy results manually.", "ts": "2026-05-03T10:40:20Z"}
+    ]
+  },
+  {
+    "session_id": "sess_021",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "Please let us filter insights by workspace and agent version.", "ts": "2026-05-03T11:20:00Z"},
+      {"role": "assistant", "content": "I can note that filtering request.", "ts": "2026-05-03T11:20:06Z"},
+      {"role": "user", "content": "The current list is too broad for our PM team.", "ts": "2026-05-03T11:20:19Z"}
+    ]
+  },
+  {
+    "session_id": "sess_022",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "We want Slack alerts when a negative cluster spikes.", "ts": "2026-05-03T12:00:00Z"},
+      {"role": "assistant", "content": "I can add that alerting request to the backlog.", "ts": "2026-05-03T12:00:11Z"},
+      {"role": "user", "content": "Polling the dashboard is not enough.", "ts": "2026-05-03T12:00:23Z"}
+    ]
+  },
+  {
+    "session_id": "sess_023",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "Please add role based access control for our analysts.", "ts": "2026-05-03T12:35:00Z"},
+      {"role": "assistant", "content": "I can log that access request.", "ts": "2026-05-03T12:35:08Z"},
+      {"role": "user", "content": "Everyone currently sees too much data.", "ts": "2026-05-03T12:35:20Z"}
+    ]
+  },
+  {
+    "session_id": "sess_024",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "I need onboarding help because I cannot connect my CRM.", "ts": "2026-05-04T09:00:00Z"},
+      {"role": "assistant", "content": "I can walk through the setup with you.", "ts": "2026-05-04T09:00:09Z"},
+      {"role": "user", "content": "The integration screen is confusing.", "ts": "2026-05-04T09:00:23Z"}
+    ]
+  },
+  {
+    "session_id": "sess_025",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "Your getting started guide did not explain how to invite teammates.", "ts": "2026-05-04T09:35:00Z"},
+      {"role": "assistant", "content": "I can clarify those onboarding steps.", "ts": "2026-05-04T09:35:07Z"},
+      {"role": "user", "content": "We got stuck on day one.", "ts": "2026-05-04T09:35:18Z"}
+    ]
+  },
+  {
+    "session_id": "sess_026",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "I signed up today and still do not understand where to upload transcripts.", "ts": "2026-05-04T10:10:00Z"},
+      {"role": "assistant", "content": "I can guide you to the import flow.", "ts": "2026-05-04T10:10:06Z"},
+      {"role": "user", "content": "The first run experience is not obvious.", "ts": "2026-05-04T10:10:20Z"}
+    ]
+  },
+  {
+    "session_id": "sess_027",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "I need help finishing setup because the onboarding checklist never updates.", "ts": "2026-05-04T10:45:00Z"},
+      {"role": "assistant", "content": "I can help troubleshoot the checklist state.", "ts": "2026-05-04T10:45:09Z"},
+      {"role": "user", "content": "It still says step one is incomplete.", "ts": "2026-05-04T10:45:24Z"}
+    ]
+  },
+  {
+    "session_id": "sess_028",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "The tutorial videos skip the part about connecting our help desk.", "ts": "2026-05-04T11:20:00Z"},
+      {"role": "assistant", "content": "I can share the missing setup steps.", "ts": "2026-05-04T11:20:08Z"},
+      {"role": "user", "content": "We cannot complete onboarding without that integration.", "ts": "2026-05-04T11:20:22Z"}
+    ]
+  },
+  {
+    "session_id": "sess_029",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "I created an account but cannot tell which button starts the first import.", "ts": "2026-05-04T12:00:00Z"},
+      {"role": "assistant", "content": "I can point you to the import action.", "ts": "2026-05-04T12:00:07Z"},
+      {"role": "user", "content": "The onboarding flow feels unclear.", "ts": "2026-05-04T12:00:18Z"}
+    ]
+  },
+  {
+    "session_id": "sess_030",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "Our admin is lost during workspace setup and permission assignment.", "ts": "2026-05-04T12:40:00Z"},
+      {"role": "assistant", "content": "I can explain the admin setup path.", "ts": "2026-05-04T12:40:11Z"},
+      {"role": "user", "content": "We need a simpler onboarding flow.", "ts": "2026-05-04T12:40:26Z"}
+    ]
+  },
+  {
+    "session_id": "sess_031",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "Search returns irrelevant conversations when I type a product name.", "ts": "2026-05-05T09:00:00Z"},
+      {"role": "assistant", "content": "I can document the search quality issue.", "ts": "2026-05-05T09:00:08Z"},
+      {"role": "user", "content": "The results feel unrelated.", "ts": "2026-05-05T09:00:19Z"}
+    ]
+  },
+  {
+    "session_id": "sess_032",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "The dashboard loads very slowly when I open the insights page.", "ts": "2026-05-05T09:35:00Z"},
+      {"role": "assistant", "content": "I can capture that performance feedback.", "ts": "2026-05-05T09:35:10Z"},
+      {"role": "user", "content": "It takes almost fifteen seconds every time.", "ts": "2026-05-05T09:35:25Z"}
+    ]
+  },
+  {
+    "session_id": "sess_033",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "The search box freezes the page after I paste a long query.", "ts": "2026-05-05T10:05:00Z"},
+      {"role": "assistant", "content": "I can report that UI issue.", "ts": "2026-05-05T10:05:06Z"},
+      {"role": "user", "content": "I have to refresh the tab to recover.", "ts": "2026-05-05T10:05:18Z"}
+    ]
+  },
+  {
+    "session_id": "sess_034",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "The clusters page times out whenever I filter by date.", "ts": "2026-05-05T10:45:00Z"},
+      {"role": "assistant", "content": "I can send that timeout issue to engineering.", "ts": "2026-05-05T10:45:09Z"},
+      {"role": "user", "content": "This makes the dashboard unusable.", "ts": "2026-05-05T10:45:22Z"}
+    ]
+  },
+  {
+    "session_id": "sess_035",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "The export button spins forever and never downloads anything.", "ts": "2026-05-05T11:20:00Z"},
+      {"role": "assistant", "content": "I can log the export failure.", "ts": "2026-05-05T11:20:08Z"},
+      {"role": "user", "content": "We rely on those exports for weekly review.", "ts": "2026-05-05T11:20:20Z"}
+    ]
+  },
+  {
+    "session_id": "sess_036",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "Inviting a new teammate causes an error page every time.", "ts": "2026-05-05T12:00:00Z"},
+      {"role": "assistant", "content": "I can flag the invite bug.", "ts": "2026-05-05T12:00:07Z"},
+      {"role": "user", "content": "We cannot onboard the rest of the team.", "ts": "2026-05-05T12:00:20Z"}
+    ]
+  },
+  {
+    "session_id": "sess_037",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "The billing dashboard shows stale numbers until I refresh twice.", "ts": "2026-05-05T12:40:00Z"},
+      {"role": "assistant", "content": "I can record that dashboard bug.", "ts": "2026-05-05T12:40:11Z"},
+      {"role": "user", "content": "This is confusing during finance reviews.", "ts": "2026-05-05T12:40:25Z"}
+    ]
+  },
+  {
+    "session_id": "sess_038",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "Our webhook setup keeps failing with a generic error message.", "ts": "2026-05-06T09:00:00Z"},
+      {"role": "assistant", "content": "I can help diagnose the webhook issue.", "ts": "2026-05-06T09:00:09Z"},
+      {"role": "user", "content": "The logs do not explain what went wrong.", "ts": "2026-05-06T09:00:21Z"}
+    ]
+  },
+  {
+    "session_id": "sess_039",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "The CRM sync disconnects every night.", "ts": "2026-05-06T09:30:00Z"},
+      {"role": "assistant", "content": "I can investigate the integration disconnect.", "ts": "2026-05-06T09:30:08Z"},
+      {"role": "user", "content": "We have to reconnect it every morning.", "ts": "2026-05-06T09:30:20Z"}
+    ]
+  },
+  {
+    "session_id": "sess_040",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "The API token creation screen is missing from settings.", "ts": "2026-05-06T10:05:00Z"},
+      {"role": "assistant", "content": "I can check whether your plan supports tokens.", "ts": "2026-05-06T10:05:10Z"},
+      {"role": "user", "content": "The docs say it should be there.", "ts": "2026-05-06T10:05:23Z"}
+    ]
+  },
+  {
+    "session_id": "sess_041",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "Your import API rejects valid JSON files from our support tool.", "ts": "2026-05-06T10:40:00Z"},
+      {"role": "assistant", "content": "I can inspect the import payload issue.", "ts": "2026-05-06T10:40:11Z"},
+      {"role": "user", "content": "We need a clearer validation error.", "ts": "2026-05-06T10:40:26Z"}
+    ]
+  },
+  {
+    "session_id": "sess_042",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "The Zendesk connection wizard never gets past step two.", "ts": "2026-05-06T11:20:00Z"},
+      {"role": "assistant", "content": "I can troubleshoot that connector flow.", "ts": "2026-05-06T11:20:10Z"},
+      {"role": "user", "content": "We cannot finish the setup.", "ts": "2026-05-06T11:20:22Z"}
+    ]
+  },
+  {
+    "session_id": "sess_043",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "Can I get usage based pricing instead of seat based pricing?", "ts": "2026-05-07T09:00:00Z"},
+      {"role": "assistant", "content": "I can note that pricing request.", "ts": "2026-05-07T09:00:07Z"},
+      {"role": "user", "content": "Our team size changes every month.", "ts": "2026-05-07T09:00:18Z"}
+    ]
+  },
+  {
+    "session_id": "sess_044",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "We want per agent billing for temporary contractors.", "ts": "2026-05-07T09:40:00Z"},
+      {"role": "assistant", "content": "I can capture that pricing feedback.", "ts": "2026-05-07T09:40:12Z"},
+      {"role": "user", "content": "Seat bundles are too rigid for us.", "ts": "2026-05-07T09:40:25Z"}
+    ]
+  },
+  {
+    "session_id": "sess_045",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "I need a cheaper plan for a small startup team.", "ts": "2026-05-07T10:20:00Z"},
+      {"role": "assistant", "content": "I can share that pricing concern.", "ts": "2026-05-07T10:20:07Z"},
+      {"role": "user", "content": "The current entry plan is too expensive.", "ts": "2026-05-07T10:20:18Z"}
+    ]
+  },
+  {
+    "session_id": "sess_046",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "Please offer monthly billing with a lower minimum commitment.", "ts": "2026-05-07T11:00:00Z"},
+      {"role": "assistant", "content": "I can log that plan flexibility request.", "ts": "2026-05-07T11:00:10Z"},
+      {"role": "user", "content": "Annual contracts are a blocker for us.", "ts": "2026-05-07T11:00:21Z"}
+    ]
+  },
+  {
+    "session_id": "sess_047",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "Can you add a startup discount for early teams?", "ts": "2026-05-07T11:40:00Z"},
+      {"role": "assistant", "content": "I can send that pricing suggestion to sales.", "ts": "2026-05-07T11:40:08Z"},
+      {"role": "user", "content": "We are comparing you with lower cost tools.", "ts": "2026-05-07T11:40:20Z"}
+    ]
+  },
+  {
+    "session_id": "sess_048",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "The team plan jumps too much in price once we cross ten seats.", "ts": "2026-05-07T12:15:00Z"},
+      {"role": "assistant", "content": "I can capture that pricing feedback.", "ts": "2026-05-07T12:15:11Z"},
+      {"role": "user", "content": "We need smoother pricing tiers.", "ts": "2026-05-07T12:15:24Z"}
+    ]
+  },
+  {
+    "session_id": "sess_049",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "We need a sandbox environment before we can purchase.", "ts": "2026-05-07T13:00:00Z"},
+      {"role": "assistant", "content": "I can note that pre purchase request.", "ts": "2026-05-07T13:00:08Z"},
+      {"role": "user", "content": "Our security team will not approve production first.", "ts": "2026-05-07T13:00:20Z"}
+    ]
+  },
+  {
+    "session_id": "sess_050",
+    "agent_id": "support-bot-v2",
+    "turns": [
+      {"role": "user", "content": "Please add a trial extension option for enterprise evaluations.", "ts": "2026-05-07T13:35:00Z"},
+      {"role": "assistant", "content": "I can pass that trial request to the team.", "ts": "2026-05-07T13:35:09Z"},
+      {"role": "user", "content": "Two weeks is not enough for procurement.", "ts": "2026-05-07T13:35:21Z"}
+    ]
+  }
+]

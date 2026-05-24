@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agnost-sentiment-engine"
+version = "0.1.0"
+description = "Topic clustering and sentiment analytics engine for support conversations."
+requires-python = ">=3.11"
+dependencies = [
+  "apscheduler",
+  "fastapi",
+  "hdbscan",
+  "httpx",
+  "kafka-python",
+  "numpy",
+  "openai",
+  "psycopg[binary]",
+  "pydantic-settings",
+  "qdrant-client",
+  "sqlalchemy",
+  "umap-learn",
+  "uvicorn[standard]",
+  "vaderSentiment",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools.packages.find]
+include = ["api*", "ingestion*", "pipeline*", "store*"]
